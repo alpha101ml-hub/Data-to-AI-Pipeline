@@ -5,3 +5,21 @@
 - a real source, cleans/validates it, and persists it into a PostgreSQL database. This is the foundation
 - of everything else - your API in Week 2 will read from this DB and your LLM in Week 3 will summarize
 - records stored here.
+
+- The mirrors how real ML/AI platforms work:
+- [Source] → [Ingestion Layer] → [Transform] → [Serving DB] → [API / Model]
+-------------- (you are here)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
