@@ -8,7 +8,10 @@
 
 - The mirrors how real ML/AI platforms work:
 - [Source] → [Ingestion Layer] → [Transform] → [Serving DB] → [API / Model]
-             (you are here)
+
+#### Rule of thumb for data pipelines:
+- "Garbage in, garbage out." If your ingestion layer is sloppy, your API will return garbage, and your
+- LLM will hallucinate on garbage. So we start here, and we start strict.
 
 
 
